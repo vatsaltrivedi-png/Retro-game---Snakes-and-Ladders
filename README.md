@@ -144,7 +144,7 @@ Controls:
 
 ## 👨‍💻 Author
 
-Made by **Your Name**
+Made by **VATSAL TRIVEDI**
 
 ---
 
