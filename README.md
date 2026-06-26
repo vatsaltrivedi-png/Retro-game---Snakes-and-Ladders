@@ -69,7 +69,7 @@ snake-ladder-game/
 ### Step 1: Clone Repository
 
 ```bash
-git clone https://github.com/your-username/snake-ladder-game.git
+git clone/github.com/vatsaltrivedi-png/snake-ladder-game.git
 cd snake-ladder-game
 ```
 
